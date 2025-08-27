@@ -1,0 +1,102 @@
+[
+  {
+    "title": "General Electric",
+    "logo": "http://geindustrial.com.ar/img/logo-ge.png",
+    "link": "https://www.geindustrial.com.ar/home"
+  },
+  {
+    "title": "ABB",
+    "logo": "https://upload.wikimedia.org/wikipedia/commons/thumb/0/00/ABB_logo.svg/1024px-ABB_logo.svg.png",
+    "link": "https://new.abb.com/south-america"
+  },
+  {
+    "title": "Siemens",
+    "logo": "https://www.cdcsoftware.com/wp-content/uploads/2019/02/Siemens-Logo.png",
+    "link": "https://www.siemens.com/ar/es.html?acz=1&gad_campaignid=9569247756"
+  },
+  {
+    "title": "Baw",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTsQFiIjvkEEHJrY_a0BFX4cuzyrxgAe3LRHA&s",
+    "link": "https://bawelectric.com/"
+  },
+  {
+    "title": "Neutroluz",
+    "logo": "https://neutroluz.com.ar/img/logo.png",
+    "link": "https://neutroluz.com.ar/"
+  },
+  {
+    "title": "Kalop",
+    "logo": "https://acdn-us.mitiendanube.com/stores/001/563/822/products/kalop-logo41-f491c7f7201c4e371d16411664964922-1024-1024.png",
+    "link": "https://kalop.com.ar/"
+  },
+  {
+    "title": "Cambre",
+    "logo": "https://migluz.ar/wp-content/uploads/2023/01/logo-cambre.jpg",
+    "link": "https://cambre.com.ar/"
+  },
+  {
+    "title": "Jeluz",
+    "logo": "https://acdn-us.mitiendanube.com/stores/001/563/822/products/logo-jeluz1-b6caf52846ecebae5816934453486622-1024-1024.png",
+    "link": "https://jeluz.net/"
+  },
+  {
+    "title": "Sica",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXf3jr1US6QFhZ9yIJA-V4i8ScIlmKAPMRng&s",
+    "link": "https://tienda.sicaelec.com/"
+  },
+  {
+    "title": "Sanderson",
+    "logo": "https://sanderson.com.ar/wp-content/uploads/2023/04/logo_Sanderson.jpg",
+    "link": "https://sanderson.com.ar/"
+  },
+  {
+    "title": "Roker",
+    "logo": "https://www.roker.com.ar/wp-content/uploads/2021/11/ROKER-logo-black.png",
+    "link": "https://www.roker.com.ar/"
+  },
+  {
+    "title": "Stanley",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhWy3mZj2EB3cxDwijJljQ_S_cbbCz9UeLwQ&s",
+    "link": "https://ar.stanleytools.global/"
+  },
+  {
+    "title": "Interelec",
+    "logo": "data:image/png;base64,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",
+    "link": "https://interelec.com.ar/"
+  },
+  {
+    "title": "Spotsline",
+    "logo": "https://www.editores.com.ar/sites/default/files/logos/spotsline_200px.PNG",
+    "link": "https://www.spotsline.com.ar/"
+  },
+  {
+    "title": "Faroluz",
+    "logo": "https://http2.mlstatic.com/D_NQ_NP_939410-MLA31653639242_082019-O.webp",
+    "link": "https://www.faroluz.com.ar/"
+  },
+  {
+    "title": "TBCin",
+    "logo": "https://www.tbcin.com.ar/static/img/logos/tbcin-bg-transparent.png",
+    "link": "https://www.tbcin.com.ar/"
+  },
+  {
+    "title": "Gabexel",
+    "logo": "https://media.electroinstalador.com/p/c9362856dc81d25743b98f6f41a4f34a/adjuntos/232/imagenes/000/016/0000016771/captura-pantalla-2021-06-07-las-152210png.png?0000-00-00-00-00-00",
+    "link": "https://www.gabexel.com.ar/"
+  },
+  {
+    "title": "Elece",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQlcQf_qF5JPeX3HTN73XENtHnYpINoW_9eXg&s",
+    "link": "http://elece.com.ar/"
+  },
+  {
+    "title": "Senlis",
+    "logo": "https://senlis.com.ar/gallery/senlis_logo-ts1481532194.png",
+    "link": "https://senlis.com.ar/"
+  },
+  {
+    "title": "Commax",
+    "logo": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT1RQ3wfRB69eSk5ym4Wl4XTByC_PIqK5nMtQ&s",
+    "link": "https://commax.com.ar/"
+  }
+]
